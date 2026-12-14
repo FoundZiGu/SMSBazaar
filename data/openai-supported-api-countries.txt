@@ -1,6 +1,6 @@
 # OpenAI API - Supported Countries and Territories
 # Source: https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories
-# Synced at: 2026-12-13T17:53:10.283Z
+# Synced at: 2026-12-14T19:27:34.424Z
 # One ISO2 code per line.
 AL
 DZ
