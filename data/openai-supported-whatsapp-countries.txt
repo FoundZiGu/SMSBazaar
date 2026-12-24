@@ -1,6 +1,6 @@
 # OpenAI WhatsApp Phone Verification - Supported Countries
 # Source: https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like
-# Synced at: 2026-12-21T10:43:37.590Z
+# Synced at: 2026-12-24T10:29:55.000Z
 # One ISO2 code per line.
 AE
 EG
